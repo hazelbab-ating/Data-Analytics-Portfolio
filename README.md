@@ -4,8 +4,7 @@ Welcome to my Data Analytics Portfolio!
 
 This repository contains my data analytics practice projects as I develop my skills in data analysis, data cleaning, data visualization, and reporting.
 
-Tools & Technologies
-
+**Tools & Technologies**
 - Microsoft Excel – Data cleaning, organization, and analysis
 - SQL (MySQL) – Data querying, filtering, and analysis
 - Power BI – Data visualization and dashboard creation
@@ -13,7 +12,6 @@ Tools & Technologies
 - Git & GitHub – Project management and version control
 
 **Projects**
-
 ### Excel Projects
 - [Sales Analysis](Excel-Projects/Sales-Analysis/)
 - [Customer Analysis](Excel-Projects/Customer-Analysis/)
