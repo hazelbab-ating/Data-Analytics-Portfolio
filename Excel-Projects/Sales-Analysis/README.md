@@ -8,21 +8,6 @@ The goal is to identify sales trends, evaluate business performance, and underst
 ## Dataset
 **Source:** Kaggle – https://www.kaggle.com/datasets/abhishekrp1517/sales-data-for-economic-data-analysis
 
-**Columns:**
-- Year
-- Month
-- Customer Age
-- Customer Gender
-- Country
-- State
-- Product Category
-- Sub Category
-- Quantity
-- Unit Cost
-- Unit Price
-- Cost
-- Revenue
-
 ## Tools Used
 - Microsoft Excel
 - Excel Formulas
