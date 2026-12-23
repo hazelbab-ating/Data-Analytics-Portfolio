@@ -14,7 +14,7 @@ This repository contains my data analytics practice projects as I develop my ski
 **Projects**
 ### Excel Projects
 - [Sales Analysis](Excel-Projects/Sales-Analysis/)
-- [Customer Analysis](Excel-Projects/Customer-Analysis/)
+- [Customer Analysis](Excel-Projects/Bike-Buyers-Analysis/)
 
 ### SQL Projects
 - [Sales Analysis](SQL-Projects/Sales-Analysis/)
