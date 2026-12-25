@@ -6,7 +6,6 @@ An Excel-based project that explores customer demographics and purchasing behavi
 ## Objectives
 - Identify which age group has the most bike buyers.
 - Analyze bike purchases by income and gender.
-- Compare bike purchases by occupation.
 - Explore purchasing patterns based on commute distance.
 - Identify which region has the most bike buyers.
 
