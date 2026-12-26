@@ -12,9 +12,3 @@ An Excel-based project that explores customer demographics and purchasing behavi
 ## Tools
 - Microsoft Excel
 
-## Analysis
-- Data Cleaning
-- PivotTables
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Dashboard Creation
