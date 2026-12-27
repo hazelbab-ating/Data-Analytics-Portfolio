@@ -36,6 +36,6 @@ These slicers allow users to filter the dashboard and explore bike purchasing pa
 - Microsoft Excel (Data Cleaning, PivotTables, Dashboard, and Slicers)
 
 ## DASHBOARD
-<img width="468" height="221" alt="bike_buyers_dashboard" src="https://github.com/user-attachments/assets/2900fb92-3b99-4a30-a969-4635b8b51278" />
+<img width="936" height="460" alt="Picture1" src="https://github.com/user-attachments/assets/d24e8ca5-2778-4e7f-b89f-329bc7fee95c" />
 
 
