@@ -14,9 +14,9 @@ An Excel-based data analysis project that explores customer demographics and pur
 - Replaced marital status abbreviations (`M` and `S`) with `Married` and `Single`.
 - Replaced gender abbreviations (`M` and `F`) with `Male` and `Female`.
 - Created an **Age Bracket** column to group customers into:
-  - Adolescent
-  - Middle Age
-  - Old
+  - Adolescent ( Younger than 31 )
+  - Middle Age ( Equal or older than 31 )
+  - Old ( Older than 55 )
 
 ## Data Analysis
 Created three PivotTables to analyze:
@@ -39,5 +39,5 @@ These slicers allow users to filter the dashboard and explore bike purchasing pa
 <img width="553" height="266" alt="image" src="https://github.com/user-attachments/assets/9f213647-47da-45ad-b531-a8b242142f40" />
 
 
-
+* Results may vary depending on the selected filters and customer segments.
 
