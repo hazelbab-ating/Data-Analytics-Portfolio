@@ -9,6 +9,12 @@ An Excel-based data analysis project that explores customer demographics and pur
 - Identify customer segments with higher bike purchasing activity.
 - Present key findings through an interactive Excel dashboard.
 
+## Key Questions
+- Which age group has the highest number of bike purchases?
+- Does average income differ between male and female bike buyers?
+- Which commute distance has the highest number of bike purchases?
+- How do bike purchasing patterns vary across customer segments?
+
 ## Data Cleaning & Preparation
 - Removed duplicate records.
 - Replaced marital status abbreviations (`M` and `S`) with `Married` and `Single`.
