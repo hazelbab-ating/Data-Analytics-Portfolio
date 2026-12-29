@@ -13,15 +13,29 @@ This repository contains my data analytics practice projects as I develop my ski
 
 **Projects**
 ### Excel Projects
-- [Sales Analysis](Excel-Projects/Sales-Analysis/)
 - [Bike Buyers Analysis](Excel-Projects/Bike-Buyers-Analysis/)
+- [FNP Sales Analysis](Excel-Projects/FNP-Sales-Analysis/)
+- [Customer_Churn_Analysis](Excel-Projects/Customer_Churn_Analysis/)
 
 ### SQL Projects
-- [Sales Analysis](SQL-Projects/Sales-Analysis/)
-- [Customer Analysis](SQL-Projects/Customer-Analysis/)
+- [COVID-19 Data Exploration](SQL-Projects/Sales-Analysis/)
+- [Retail Sales Analysis](SQL-Projects/Customer-Analysis/)
+- [Football Transfer Market Analysis](SQL-Projects/Customer-Analysis/)
 
 ### Power BI Projects
-- [Sales Dashboard](Power-BI-Projects/Sales-Dashboard/)
+- [Airbnb Dashboard](Power-BI-Projects/Sales-Dashboard/)
+- [Walmart Sales Dashboard](Power-BI-Projects/Sales-Dashboard/)
+- [Data Jobs Dashboard](Power-BI-Projects/Sales-Dashboard/)
+
+### Python-Based Projects
+- [Amazon Sales EDA](Power-BI-Projects/Sales-Dashboard/)
+- [Netflix Content Analytics](Power-BI-Projects/Sales-Dashboard/)
+- [Customer Segmentation (RFM)](Power-BI-Projects/Sales-Dashboard/)
+
+### End-to-End Projects
+- [Olist E-commerce Analytics](Power-BI-Projects/Sales-Dashboard/)
+- [Wastewater Quality Analysis](Power-BI-Projects/Sales-Dashboard/)
+- [Supply Chain Analytics](Power-BI-Projects/Sales-Dashboard/)
 
 ## About This Portfolio
 
