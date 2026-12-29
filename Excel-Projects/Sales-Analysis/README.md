@@ -5,8 +5,6 @@ This project focuses on analyzing sales transactions using Microsoft Excel. The 
 
 The goal is to identify sales trends, evaluate business performance, and understand customer purchasing behavior.
 
-## Dataset
-**Source:** Kaggle – https://www.kaggle.com/datasets/abhishekrp1517/sales-data-for-economic-data-analysis
 
 ## Tools Used
 - Microsoft Excel
